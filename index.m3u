@@ -1,0 +1,55 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TF1.fr@SD" tvg-logo="https://i.imgur.com/rN5M2m6.png" group-title="General",TF1 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/tf1/browser-HLS8/tf1.m3u8
+#EXTINF:-1 tvg-id="France2.fr@SD" tvg-logo="https://i.imgur.com/AByF8Pj.png" group-title="General",France 2 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/france2/browser-HLS8/france2.m3u8
+#EXTINF:-1 tvg-id="France3.fr@SD" tvg-logo="https://i.imgur.com/rN5M2m6.png" group-title="General",France 3 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/france3/browser-HLS8/france3.m3u8
+#EXTINF:-1 tvg-id="CanalPlus.fr@SD" tvg-logo="https://i.imgur.com/39N9o5Y.png" group-title="General",Canal+ (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/canalplus/browser-HLS8/canalplus.m3u8
+#EXTINF:-1 tvg-id="France5.fr@SD" tvg-logo="https://i.imgur.com/6Xy1Uq6.png" group-title="Educational",France 5 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/france5/browser-HLS8/france5.m3u8
+#EXTINF:-1 tvg-id="M6.fr@SD" tvg-logo="https://i.imgur.com/Y36zQ1N.png" group-title="General",M6 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/m6/browser-HLS8/m6.m3u8
+#EXTINF:-1 tvg-id="Arte.fr@SD" tvg-logo="https://i.imgur.com/7iK6n69.png" group-title="Culture",Arte (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/arte/browser-HLS8/arte.m3u8
+#EXTINF:-1 tvg-id="C8.fr@SD" tvg-logo="https://i.imgur.com/YvVq6wE.png" group-title="General",C8 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/d8/browser-HLS8/d8.m3u8
+#EXTINF:-1 tvg-id="W9.fr@SD" tvg-logo="https://i.imgur.com/39N9o5Y.png" group-title="Entertainment",W9 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8
+#EXTINF:-1 tvg-id="TMC.fr@SD" tvg-logo="https://i.imgur.com/AByF8Pj.png" group-title="Entertainment",TMC (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8
+#EXTINF:-1 tvg-id="TFX.fr@SD" tvg-logo="https://i.imgur.com/FshY0Rz.png" group-title="Entertainment",TFX (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8
+#EXTINF:-1 tvg-id="NRJ12.fr@SD" tvg-logo="https://i.imgur.com/rN5M2m6.png" group-title="Entertainment",NRJ 12 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/nrj12/browser-HLS8/nrj12.m3u8
+#EXTINF:-1 tvg-id="LCP.fr@SD" tvg-logo="https://i.imgur.com/8YhG9mC.png" group-title="Public",LCP (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/lcp/browser-HLS8/lcp.m3u8
+#EXTINF:-1 tvg-id="France4.fr@SD" tvg-logo="https://i.imgur.com/8YhG9mC.png" group-title="Entertainment",France 4 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/france4/browser-HLS8/france4.m3u8
+#EXTINF:-1 tvg-id="BFMTV.fr@SD" tvg-logo="https://i.imgur.com/6DizL9d.png" group-title="News",BFM TV (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/bfmtv/browser-HLS8/bfmtv.m3u8
+#EXTINF:-1 tvg-id="CNews.fr@SD" tvg-logo="https://i.imgur.com/39N9o5Y.png" group-title="News",CNews (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/cnews/browser-HLS8/cnews.m3u8
+#EXTINF:-1 tvg-id="CStar.fr@SD" tvg-logo="https://i.imgur.com/AByF8Pj.png" group-title="Music",CStar (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8
+#EXTINF:-1 tvg-id="Gulli.fr@SD" tvg-logo="https://i.imgur.com/FshY0Rz.png" group-title="Kids",Gulli (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/gulli/browser-HLS8/gulli.m3u8
+#EXTINF:-1 tvg-id="FranceInfo.fr@SD" tvg-logo="https://i.imgur.com/rN5M2m6.png" group-title="News",Franceinfo: (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/franceinfo/browser-HLS8/franceinfo.m3u8
+#EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-logo="https://i.imgur.com/8YhG9mC.png" group-title="Sports",L'Équipe (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/lequipe/browser-HLS8/lequipe.m3u8
+#EXTINF:-1 tvg-id="6ter.fr@SD" tvg-logo="https://i.imgur.com/2nd5Cox.png" group-title="Entertainment",6ter (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/6ter/browser-HLS8/6ter.m3u8
+#EXTINF:-1 tvg-id="RMCStory.fr@SD" tvg-logo="https://i.imgur.com/6Xy1Uq6.png" group-title="General",RMC Story (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/rmcstory/browser-HLS8/rmcstory.m3u8
+#EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-logo="https://i.imgur.com/7iK6n69.png" group-title="Documentary",RMC Découverte (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/rmcdecouverte/browser-HLS8/rmcdecouverte.m3u8
+#EXTINF:-1 tvg-id="Cherie25.fr@SD" tvg-logo="https://i.imgur.com/YvVq6wE.png" group-title="Entertainment",Chérie 25 (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/cherie25/browser-HLS8/cherie25.m3u8
+#EXTINF:-1 tvg-id="LCI.fr@SD" tvg-logo="https://i.imgur.com/Fis1O3C.png" group-title="News",LCI (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/lci/browser-HLS8/lci.m3u8
+#EXTINF:-1 tvg-id="CanalPlusCinema.fr@SD" tvg-logo="https://i.imgur.com/39N9o5Y.png" group-title="Movies",Canal+ Cinéma (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/canalpluscinema/browser-HLS8/canalpluscinema.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport.fr@SD" tvg-logo="https://i.imgur.com/AByF8Pj.png" group-title="Sports",Canal+ Sport (1080p) [Geo-blocked] [Geo-Blocked]
+https://viamotionhsi.netplus.ch/live/eds/canalplussport/browser-HLS8/canalplussport.m3u8
